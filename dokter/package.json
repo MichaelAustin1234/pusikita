@@ -1,0 +1,29 @@
+{
+  "name": "dokter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 5002",
+    "build": "next build",
+    "start": "next start -p 5002",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "mysql2": "^3.9.1",
+    "tailwindcss": "^3.4.1",
+    "autoprefixer": "^10.0.1",
+    "postcss": "^8",
+    "@heroicons/react": "^2.1.1",
+    "react-hook-form": "^7.50.1",
+    "react-hot-toast": "^2.4.1",
+    "date-fns": "^3.3.1",
+    "bcrypt": "^5.1.1"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.1.0"
+  }
+}
